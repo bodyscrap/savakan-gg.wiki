@@ -21,7 +21,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。運営上�
   - start.ggフリーなevent作成(start.ggに結果を上げられないけれど…)
 
 **基本画面構成**
-<img width="1904" height="1023" alt="image" src="https://github.com/user-attachments/assets/3db06b73-f187-4ae7-9f26-1e8e4322d0ca" />
+<img width="1904"  alt="image" src="https://github.com/user-attachments/assets/3db06b73-f187-4ae7-9f26-1e8e4322d0ca" />
 
 ① 選択中スナップショット
 savakan-ggではeventのデータをスナップショットという単位で操作します。  
