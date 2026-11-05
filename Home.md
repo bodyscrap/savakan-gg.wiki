@@ -3,7 +3,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。運営上�
 まず、単体で使ってみる分には1～5を読んでおけばOK。  
 より進んだ使い方をしたくなったらそれ以降も読んでみましょう。
 
-現在のバージョンは[v0.19.3](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.19.3)です。  
+現在のバージョンは[v0.20.0](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.20.0)です。  
 
 # 主な機能  
 
@@ -23,6 +23,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。運営上�
   - 認証付きリモートDQ申請
 - ローカルeventの作成
   - start.ggフリーなevent作成(start.ggに結果を上げられないけれど…)
+  - ローカル&2人限定! N先機能(First to N wins)。揉めたらこれで
 
 **基本画面構成**
 <img width="1098" alt="image" src="https://github.com/user-attachments/assets/fc08b225-43d6-4857-887c-c166faa75ea1" />
