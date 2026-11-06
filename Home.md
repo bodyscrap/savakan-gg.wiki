@@ -23,6 +23,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。運営上�
   - 認証付きリモートDQ申請
 - ローカルeventの作成
   - start.ggフリーなevent作成(start.ggに結果を上げられないけれど…)
+  - csvやtwipla経由で楽々参加者入力
   - ローカル&2人限定! N先機能(First to N wins)。揉めたらこれで
 
 **基本画面構成**
