@@ -4,7 +4,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。運営上�
 続いて3～5を読んでおけばメインの使い方はOK。  
 より進んだ使い方をしたくなったらそれ以降も読んでみましょう。
 
-現在のバージョンは[v0.24.0](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.24.0)です。  
+現在のバージョンは[v0.24.1](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.24.1)です。  
 
 # 主な機能  
 
