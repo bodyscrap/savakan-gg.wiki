@@ -62,7 +62,7 @@ tauriプロジェクトなので環境さえ作れば一応Linuxでもビルド�
 
 # メニューのおおざっぱな分類
 
-<img width="1690" height="908" alt="image" src="https://github.com/user-attachments/assets/72d06305-5c17-4de3-9960-83aa0c48193f" />
+<img width="1690" alt="image" src="https://github.com/user-attachments/assets/72d06305-5c17-4de3-9960-83aa0c48193f" />
 
 メニューの分類は上の様になっていて、基本的には上から下に向かうほど発展的な機能になっていきます。  
 まずは、スナップショットとブラケットで使ってみてから、徐々にオーバーレイやアイテムリストを使っていきましょう。  
