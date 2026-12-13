@@ -35,7 +35,8 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。
   - 各試合の動画中の開始時間を半自動で生成
 
 **基本画面構成**
-<img width="1098" alt="image" src="https://github.com/user-attachments/assets/fc08b225-43d6-4857-887c-c166faa75ea1" />
+
+<img width="1690" alt="image" src="https://github.com/user-attachments/assets/89b2f7b3-1b14-40c3-a7a0-a34a2aee4f57" />
 
 ① 選択中スナップショット
 savakan-ggではeventのデータをスナップショットという単位で操作します。  
