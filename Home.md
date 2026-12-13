@@ -61,7 +61,7 @@ savakan-ggで大会データをスナップショットという単位で操作�
 
 # メニューのおおざっぱな分類
 
-<img width="1170" height="765" alt="image" src="https://github.com/user-attachments/assets/69c63620-7e09-44d2-9226-ab87890572dd" />
+<img width="1170" alt="image" src="https://github.com/user-attachments/assets/69c63620-7e09-44d2-9226-ab87890572dd" />
 
 メニューの上から下に向かうほど順に発展的な機能になっていきます。  
 まずは、スナップショットとブラケットを使ってみてから、徐々にオーバーレイやアイテムリストを使っていきましょう。  
