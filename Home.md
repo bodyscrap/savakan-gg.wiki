@@ -10,6 +10,10 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。
 - 3～5 : 慣れてきた人向け。配信とかにも活用したい。  
 - それ以降 : 高度な拡張機能やオフ大会向け通信機能。
 
+Q.「やりたいことに質問形式で答えて欲しい!」
+A. [Gemini Notebook](https://notebook.google.com/?hl=ja)にこのWikiのURL(https://github.com/bodyscrap/savakan-gg/wiki/Home)を入れて質問してみましょう。  
+   自動更新はされないのでURLは更新されたら入れなおしましょう。
+
 現在の最新バージョンは[v0.25.1](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.25.1)です。  
 バグ報告や要望はissueを投げるか、X([Savaki](https://x.com/svk_jpn))まで。  
 
