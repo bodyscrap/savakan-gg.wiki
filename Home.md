@@ -57,7 +57,10 @@ savakan-ggで大会データをスナップショットという単位で操作�
 
 # インストール&起動
 
-[Release](https://github.com/bodyscrap/savakan-gg/releases)ページから最新の`savakan-gg.exe`をダウンロードしてダブルクリックで起動するだけ!(Windows用)
+はじめて入れる場合は、  
+[Release](https://github.com/bodyscrap/savakan-gg/releases)ページから最新のインストーラーを`savakan-gg_{バージョン番号}_x64-setup.exe `をダウンロードしてインストールしてください。  
+アプリ本体自体は小さいのでインストールはすぐに終わります。  
+以降は自動アップデート時点で最新版を取得可能です。(もちろん上記最新版を手動で入れなおしても良い)。  
 
 動作が怪しいときはアプリケーションのデータフォルダを消去しましょう。  
 以下はCドライブにユーザフォルダがある場合のpathです。
