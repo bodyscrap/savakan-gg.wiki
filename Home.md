@@ -14,7 +14,7 @@ Q.「やりたいことに質問形式で答えて欲しい!」
 A. [Gemini Notebook](https://notebook.google.com/?hl=ja)に[このWikiのURL](https://github.com/bodyscrap/savakan-gg/wiki/Home)を入れて質問してみましょう。  
    自動更新はされないので更新されたらURLを入れなおしましょう。
 
-現在の最新バージョンは[v0.26.0](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.26.0)です。 
+現在の最新バージョンは[v0.26.1](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.26.1)です。 
 `savakan-gg_{バージョン番号}_x64-setup.exe` がインストーラになります(他のファイルは不要)。   
 バグ報告や要望はissueを投げるか、X([Savaki](https://x.com/svk_jpn))まで。  
 
