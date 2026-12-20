@@ -12,7 +12,7 @@ savakan-ggは格ゲー向けトーナメント管理ツールです。
 
 Q.「やりたいことに質問形式で答えて欲しい!」  
 A. [Gemini Notebook](https://notebook.google.com/?hl=ja)に[このWikiのURL](https://github.com/bodyscrap/savakan-gg/wiki/Home)を入れて質問してみましょう。  
-   自動更新はされないので更新されたらURLを入れなおしましょう。
+   自動更新はされないので更新されたらURLを入れなおしましょう。一応[こちらで用意したNotebook](https://notebook.google.com/notebook/6f07fd43-c324-4972-8725-6a41f2140eaa)も貼っておきます。
 
 現在の最新バージョンは[v0.26.1](https://github.com/bodyscrap/savakan-gg/releases/tag/v0.26.1)です。 
 `savakan-gg_{バージョン番号}_x64-setup.exe` がインストーラになります(他のファイルは不要)。   
