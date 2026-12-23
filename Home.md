@@ -41,7 +41,7 @@ A. [Gemini Notebook](https://notebook.google.com/?hl=ja)に[このWikiのURL](ht
 
 **基本画面構成**
 
-<img width="1690" alt="image" src="https://github.com/user-attachments/assets/89b2f7b3-1b14-40c3-a7a0-a34a2aee4f57" />
+<img width="1690" alt="アプリの基本画面" src="https://github.com/user-attachments/assets/89b2f7b3-1b14-40c3-a7a0-a34a2aee4f57" />
 
 ① 選択中スナップショット
 savakan-ggで大会データをスナップショットという単位で操作します。  
@@ -69,7 +69,7 @@ savakan-ggで大会データをスナップショットという単位で操作�
 
 # メニューのおおざっぱな分類
 
-<img width="1170" alt="image" src="https://github.com/user-attachments/assets/69c63620-7e09-44d2-9226-ab87890572dd" />
+<img width="1170" alt="メニューの分類" src="https://github.com/user-attachments/assets/69c63620-7e09-44d2-9226-ab87890572dd" />
 
 メニューの上から下に向かうほど順に発展的な機能になっていきます。  
 まずは、スナップショットとブラケットを使ってみてから、徐々にオーバーレイやアイテムリストを使っていきましょう。  
